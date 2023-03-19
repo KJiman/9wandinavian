@@ -55,8 +55,23 @@
     }
   }
   h2 {
-    font-size: 24px;
+    font-size: 22px;
     font-weight: bold;
+    padding-left: 1rem;
+    position: relative;
+    @media screen and (min-width: 768px) {
+      font-size: 24px;
+    }
+    &::after {
+      position: absolute;
+      top: 0;
+      left: 0;
+      display: block;
+      width: 4px;
+      height: 36px;
+      background-color: #f28e1b;
+      content: '';
+    }
   }
   h3 {
     font-size: 20px;
@@ -99,10 +114,6 @@
   em {
     font-weight: bold;
   }
-  hr {
-    width: calc(100% - 2rem);
-    margin: 0 auto;
-  }
   a {
     color: #f28e1b;
     font-size: 16px;
@@ -113,10 +124,13 @@
       letter-spacing: 0.1em;
     }
   }
-  ul,
-  ol {
+  ul {
     list-style: none;
-    margin-left: 4%;
+    margin-left: 12px;
+  }
+  ol {
+    list-style: decimal;
+    margin-left: 50px;
   }
   li {
     padding-left: 10px;
@@ -137,7 +151,7 @@
   }
   blockquote {
     background-color: #ffffff1a;
-    margin: 1rem 2rem 1rem 1rem;
+    margin: 1rem 0;
     padding: 1rem;
     border-left: 2px solid #fff;
     p {
