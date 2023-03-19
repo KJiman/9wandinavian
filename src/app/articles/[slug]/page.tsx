@@ -11,6 +11,7 @@ import classes from '@/src/styles/article.module.scss'
 
 // ISR
 export const revalidate = 60
+const ogAltImageUrl = '/og-alt.png'
 
 /**
  * 投稿詳細取得メソッドのwrapper関数
@@ -43,15 +44,48 @@ export async function generateMetadata({
       description: article?.description
         ? article.description
         : '9wandinavian blog article.',
+      images: [
+        {
+          url: article?.thumbnail?.src
+            ? article?.thumbnail?.src
+            : '/default-thumbnail.png',
+          width: 800,
+          height: 600,
+        },
+        {
+          url: article?.thumbnail?.src
+            ? article?.thumbnail?.src
+            : ogAltImageUrl,
+          width: 1800,
+          height: 1600,
+          alt: 'ogp画像',
+        },
+      ],
       type: 'article',
     },
-    // twitter: {
-    //   title: article?.title ? article.title : 'Not Found',
-    //   description: article?.description
-    //     ? article.description
-    //     : '9wandinavian blog article.',
-    //   images: article?.thumbnail?.src ? article.thumbnail.src : ogImageUrl,
-    // },
+    twitter: {
+      title: article?.title ? article.title : 'Not Found',
+      description: article?.description
+        ? article.description
+        : '9wandinavian blog article.',
+      images: [
+        {
+          url: article?.thumbnail?.src
+            ? article?.thumbnail?.src
+            : '/default-thumbnail.png',
+          width: 800,
+          height: 600,
+        },
+        {
+          url: article?.thumbnail?.src
+            ? article?.thumbnail?.src
+            : ogAltImageUrl,
+          width: 1800,
+          height: 1600,
+          alt: 'ogp画像',
+        },
+      ],
+    },
   }
 }
 
