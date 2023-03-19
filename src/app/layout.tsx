@@ -5,7 +5,7 @@ import Header from '@/src/app/components/header'
 
 const siteName = '9wandinavian'
 const description = '9wandinavian personal blog'
-// const url = 'https://ドメイン'
+const url = 'https://www.9wandinavian.com'
 const ogImageUrl = '/og.png'
 const ogAltImageUrl = '/og-alt.png'
 
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
       template: '%s | 9wandinavian',
     },
     description,
-    // url,
+    url,
     siteName,
     images: [
       {
@@ -45,12 +45,25 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary',
+    images: [
+      {
+        url: ogImageUrl,
+        width: 800,
+        height: 600,
+      },
+      {
+        url: ogAltImageUrl,
+        width: 1800,
+        height: 1600,
+        alt: 'ogp画像',
+      },
+    ],
+  },
+  alternates: {
+    canonical: url,
   },
   // verification: {
   //   google: 'サーチコンソール',
-  // },
-  // alternates: {
-  //   canonical: url,
   // },
 }
 
