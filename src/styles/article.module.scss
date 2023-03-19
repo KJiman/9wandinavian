@@ -1,0 +1,181 @@
+.container {
+  max-width: 800px;
+}
+
+// サムネイル
+.thumbnail {
+  width: 100%;
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+}
+
+// 作成日
+.date {
+  display: flex;
+  justify-content: center;
+  font-size: 14px;
+  margin: 32px auto 28px;
+  text-align: center;
+  @media screen and (min-width: 768px) {
+    font-size: 16px;
+  }
+  svg {
+    display: inline-block;
+  }
+}
+
+// 記事タイトル
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 1.2;
+  text-align: left;
+  @media screen and (min-width: 768px) {
+    font-size: 32px;
+    text-align: center;
+  }
+}
+
+// Markdown
+.content {
+  margin-top: 16px;
+  @media screen and (min-width: 768px) {
+    margin-top: 18px;
+  }
+  h1 {
+    font-size: 24px;
+    line-height: 1.2;
+    text-align: left;
+    @media screen and (min-width: 768px) {
+      font-size: 32px;
+      text-align: center;
+    }
+  }
+  h2 {
+    font-size: 24px;
+    font-weight: bold;
+  }
+  h3 {
+    font-size: 20px;
+    font-weight: bold;
+  }
+  h4,
+  h5,
+  h6 {
+    font-size: 20px;
+    font-weight: bold;
+  }
+  p {
+    font-size: 16px;
+    line-height: 1.6;
+    letter-spacing: 0.08em;
+    margin: 32px 0;
+    @media screen and (min-width: 768px) {
+      font-size: 18px;
+      line-height: 1.7;
+      letter-spacing: 0.1em;
+      margin: 36px 0;
+    }
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+  img {
+    width: 100%;
+    margin: 24px auto;
+    border-radius: 5px;
+    box-shadow: 2px 2px 20px -12px #000000;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+  }
+  strong {
+    font-weight: bold;
+  }
+  em {
+    font-weight: bold;
+  }
+  hr {
+    width: calc(100% - 2rem);
+    margin: 0 auto;
+  }
+  a {
+    color: #f28e1b;
+    font-size: 16px;
+    line-height: 1.5;
+    text-decoration: underline;
+    @media screen and (min-width: 768px) {
+      font-size: 18px;
+      letter-spacing: 0.1em;
+    }
+  }
+  ul,
+  ol {
+    list-style: none;
+    margin-left: 4%;
+  }
+  li {
+    padding-left: 10px;
+    margin-top: 10px;
+  }
+  code {
+    background-color: #151515;
+    border-radius: 2px;
+    font-size: 15px;
+    display: inline-block;
+    margin: 0 5px;
+    letter-spacing: 0.05em;
+    padding: 3px 6px;
+    -webkit-border-radius: 2px;
+    -moz-border-radius: 2px;
+    -ms-border-radius: 2px;
+    -o-border-radius: 2px;
+  }
+  blockquote {
+    background-color: #ffffff1a;
+    margin: 1rem 2rem 1rem 1rem;
+    padding: 1rem;
+    border-left: 2px solid #fff;
+    p {
+      margin-top: 0;
+      font-size: 14px;
+      @media screen and (min-width: 768px) {
+        font-size: 16px;
+      }
+    }
+  }
+  table {
+    margin: 14px auto;
+    @media screen and (min-width: 768px) {
+      margin: 16px auto;
+    }
+  }
+  thead {
+    background-color: #ffffff33;
+  }
+  tr {
+    &:not(:last-of-type) {
+      border-bottom: 1px solid #ffffff;
+    }
+  }
+  th {
+    font-size: 16px;
+    text-align: left;
+    padding: 0.5rem;
+    border-bottom: 1px solid #fff;
+    &:not(:last-of-type) {
+      border-right: 1px solid #fff;
+    }
+  }
+  td {
+    font-size: 14px;
+    padding: 0.5rem;
+    &:not(:last-of-type) {
+      border-right: 1px solid #fff;
+    }
+  }
+}
