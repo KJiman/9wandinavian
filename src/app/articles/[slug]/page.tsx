@@ -47,14 +47,14 @@ export async function generateMetadata({
       images: [
         {
           url: article?.thumbnail?.src
-            ? `/${article?.thumbnail?.src}`
+            ? article?.thumbnail?.src
             : '/default-thumbnail.png',
           width: 800,
           height: 600,
         },
         {
           url: article?.thumbnail?.src
-            ? `/${article?.thumbnail?.src}`
+            ? article?.thumbnail?.src
             : ogAltImageUrl,
           width: 1800,
           height: 1600,
@@ -71,14 +71,14 @@ export async function generateMetadata({
       images: [
         {
           url: article?.thumbnail?.src
-            ? `/${article?.thumbnail?.src}`
+            ? article?.thumbnail?.src
             : '/default-thumbnail.png',
           width: 800,
           height: 600,
         },
         {
           url: article?.thumbnail?.src
-            ? `/${article?.thumbnail?.src}`
+            ? article?.thumbnail?.src
             : ogAltImageUrl,
           width: 1800,
           height: 1600,
