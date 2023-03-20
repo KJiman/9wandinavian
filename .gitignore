@@ -39,4 +39,11 @@ next-env.d.ts
 .vscode
 
 # PWA
-/public/site.webmanifest
+**/public/site.webmanifest
+**/public/manifest.json
+**/public/sw.js
+**/public/workbox-*.js
+**/public/worker-*.js
+**/public/sw.js.map
+**/public/workbox-*.js.map
+**/public/worker-*.js.map

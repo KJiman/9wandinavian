@@ -10,6 +10,7 @@ const ogImageUrl = '/og.png'
 const ogAltImageUrl = '/og-alt.png'
 
 export const metadata: Metadata = {
+  // manifest: 'https://9wandinavian.com/manifest.json',
   title: {
     default: 'HOME | 9wandinavian',
     template: '%s | 9wandinavian',
