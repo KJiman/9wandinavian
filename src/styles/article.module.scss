@@ -59,8 +59,10 @@
     font-weight: bold;
     padding-left: 1rem;
     position: relative;
+    margin: 32px 0;
     @media screen and (min-width: 768px) {
       font-size: 24px;
+      margin: 36px 0;
     }
     &::after {
       position: absolute;
@@ -76,6 +78,10 @@
   h3 {
     font-size: 20px;
     font-weight: bold;
+    margin: 32px 0;
+    @media screen and (min-width: 768px) {
+      margin: 36px 0;
+    }
   }
   h4,
   h5,
@@ -125,12 +131,18 @@
     }
   }
   ul {
-    list-style: none;
-    margin-left: 12px;
+    list-style: disc;
+    margin-left: 24px;
+    @media screen and (min-width: 768px) {
+      margin-left: 36px;
+    }
   }
   ol {
     list-style: decimal;
-    margin-left: 50px;
+    margin-left: 36px;
+    @media screen and (min-width: 768px) {
+      margin-left: 48px;
+    }
   }
   li {
     padding-left: 10px;
