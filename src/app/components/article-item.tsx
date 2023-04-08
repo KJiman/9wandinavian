@@ -33,7 +33,7 @@ export default function ArticleItem({ article }: { article: Article }) {
               {article.title}
             </h1>
           </figcaption>
-          <span className="absolute bottom-6 right-6 drop-shadow-md">
+          <span className="absolute bottom-6 right-6 drop-shadow-md text-shadow">
             {format(new Date(article._sys.createdAt), 'MMM d, yyyy')}
           </span>
         </figure>

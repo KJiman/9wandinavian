@@ -17,7 +17,7 @@ module.exports = {
     function ({ addUtilities }) {
       addUtilities({
         '.text-shadow': {
-          textShadow: '0px 3px 20px gray',
+          textShadow: '1px 1px 3px gray',
         },
       })
     },

@@ -76,10 +76,11 @@
     }
   }
   h3 {
-    font-size: 20px;
+    font-size: 22px;
     font-weight: bold;
     margin: 32px 0;
     @media screen and (min-width: 768px) {
+      font-size: 24px;
       margin: 36px 0;
     }
   }
@@ -108,7 +109,6 @@
     width: 100%;
     margin: 24px auto;
     border-radius: 5px;
-    box-shadow: 2px 2px 20px -12px #000000;
     -webkit-border-radius: 5px;
     -moz-border-radius: 5px;
     -ms-border-radius: 5px;
